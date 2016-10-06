@@ -1,9 +1,11 @@
 # API References
 
 ## Particle Accelerator
-    <Particles id={0} classification="ALL">
-        <Pattern classification="classification" component={} expanded={} />
-    </Particles>
+``` javascript
+<Particles id={0} classification="ALL">
+    <Pattern classification="classification" component={} expanded={} />
+</Particles>
+```
 
 ### Particles
 
@@ -33,15 +35,17 @@ Will be used for as a template for the specified classification of particle.  Pa
 
 The example below will display the title and subject of the particle supplied to it.
 
-    import React from 'react'
-    
-    require('../style/Project.scss')
-    
-    const Project = ({particle}) => {
-    
-        <h1>{particle.title}</h1>
-        <h3>{particle.subject}</h3>
-    
-    }
-    
-    export default Project
+```javascript
+import React from 'react'
+
+require('../style/Project.scss')
+
+const Project = ({particle}) => {
+
+    <h1>{particle.title}</h1>
+    <h3>{particle.subject}</h3>
+
+}
+
+export default Project
+```
